@@ -1,7 +1,7 @@
 {
   "version": 1,
   "notice": "🎉 欢迎使用！加入 QQ 群获取最新刷机包、更新公告与使用教程",
-  "highlights": ["ColorOS", "免费分享"],
+  "highlights": ["ColorOS 17", "长期维护", "免费分享"],
   "author": {
     "name": "🐾白墨🐾Whiteink🐾",
     "tagline": "刷机包作者 / 搬运 / 折腾",
@@ -14,20 +14,20 @@
       "id": "qq",
       "title": "QQ 群",
       "summary": "点击加入群聊",
-      "url": "https://qm.qq.com/q/H0mlijbxUk",
+      "url": "https://qm.qq.com/q/WhiteinkAD",
       "scheme": ""
     },
     {
       "id": "douyin",
       "title": "抖音",
       "summary": "点击打开抖音主页",
-      "url": "https://v.douyin.com/0zmbcspGwNo/ 1@8.com :8pm"
+      "url": "https://www.douyin.com/user/Whiteink666"
     },
     {
       "id": "coolapk",
       "title": "酷安",
       "summary": "点击打开酷安主页",
-      "url": "https://www.coolapk.com/u/30264531"
+      "url": "https://www.coolapk.com/u/Whiteink666"
     }
   ],
   "recommendations": [
@@ -50,6 +50,6 @@
     "owner": "Whiteink666",
     "repo": "Whiteink.AD",
     "tagPrefix": "v",
-    "downloadUrlTemplate": ""
+    "downloadUrlTemplate": "https://github.com/Whiteink666/Whiteink.AD/releases/tag/{tag}"
   }
 }
