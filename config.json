@@ -32,17 +32,17 @@
   ],
   "recommendations": [
     {
-      "id": "rec-sample",
-      "title": "示例推荐 · 请替换",
-      "summary": "在 config.json 的 recommendations 里配置你自己的推荐内容",
-      "url": "https://github.com/Whiteink666/Whiteink.AD",
-      "badge": "热门"
-    },
-    {
       "id": "rec-repo",
       "title": "Whiteink.AD 仓库",
       "summary": "远程配置与版本 tag 都放在这个仓库",
       "url": "https://github.com/Whiteink666/Whiteink.AD",
+      "badge": "仓库"
+    }
+    {
+      "id": "Android Live Window",
+      "title": "安卓实况窗",
+      "summary": "远程配置与版本 tag 都放在这个仓库",
+      "url": "https://github.com/Whiteink666/ColorOS-",
       "badge": "仓库"
     }
   ],
