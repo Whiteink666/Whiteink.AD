@@ -1,5 +1,7 @@
 {
   "version": 1,
+  "notice": "🎉 欢迎使用！加入 QQ 群获取最新刷机包、更新公告与使用教程",
+  "highlights": ["ColorOS 17", "长期维护", "免费分享"],
   "author": {
     "name": "🐾白墨🐾Whiteink🐾",
     "tagline": "刷机包作者 / 搬运 / 折腾",
@@ -33,7 +35,7 @@
       "title": "示例推荐 · 请替换",
       "summary": "在 config.json 的 recommendations 里配置你自己的推荐内容",
       "url": "https://github.com/Whiteink666/Whiteink.AD",
-      "badge": "示例"
+      "badge": "热门"
     },
     {
       "id": "rec-repo",
