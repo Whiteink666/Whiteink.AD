@@ -33,7 +33,7 @@
   "recommendations": [
     {
       "id": "rec-repo",
-      "title": "Whiteink.AD 仓库",
+      "title": "WhiteinkAD 仓库",
       "summary": "远程配置与版本 tag 都放在这个仓库",
       "url": "https://github.com/Whiteink666/Whiteink.AD",
       "badge": "仓库"
