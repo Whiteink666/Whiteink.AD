@@ -1,7 +1,7 @@
 {
   "version": 1,
   "notice": "🎉 欢迎使用！加入 QQ 群获取最新刷机包、更新公告与使用教程",
-  "highlights": ["ColorOS 17", "长期维护", "免费分享"],
+  "highlights": ["ColorOS", "免费分享"],
   "author": {
     "name": "🐾白墨🐾Whiteink🐾",
     "tagline": "刷机包作者 / 搬运 / 折腾",
@@ -14,37 +14,37 @@
       "id": "qq",
       "title": "QQ 群",
       "summary": "点击加入群聊",
-      "url": "https://qm.qq.com/q/WhiteinkAD",
+      "url": "https://qm.qq.com/q/H0mlijbxUk",
       "scheme": ""
     },
     {
       "id": "douyin",
       "title": "抖音",
       "summary": "点击打开抖音主页",
-      "url": "https://www.douyin.com/user/Whiteink666"
+      "url": "https://v.douyin.com/0zmbcspGwNo/ 1@8.com :8pm"
     },
     {
       "id": "coolapk",
       "title": "酷安",
       "summary": "点击打开酷安主页",
-      "url": "https://www.coolapk.com/u/Whiteink666"
+      "url": "https://www.coolapk.com/u/30264531"
     }
   ],
   "recommendations": [
-    {
-      "id": "rec-sample",
-      "title": "示例推荐 · 请替换",
-      "summary": "在 config.json 的 recommendations 里配置你自己的推荐内容",
-      "url": "https://github.com/Whiteink666/Whiteink.AD",
-      "badge": "热门",
-      "author": "🐾白墨🐾Whiteink🐾"
-    },
     {
       "id": "rec-repo",
       "title": "Whiteink.AD 仓库",
       "summary": "远程配置与版本 tag 都放在这个仓库",
       "url": "https://github.com/Whiteink666/Whiteink.AD",
       "badge": "仓库",
+      "author": "🐾白墨🐾Whiteink🐾"
+    }.
+    {
+      "id": "Android Live Window",
+      "title": "安卓实况窗",
+      "summary": "让任意自定义内容常驻显示在 ColorOS 的流体云胶囊中。",
+      "url": "https://github.com/Whiteink666/ColorOS-",
+      "badge": "推荐",
       "author": "🐾白墨🐾Whiteink🐾"
     }
   ],
